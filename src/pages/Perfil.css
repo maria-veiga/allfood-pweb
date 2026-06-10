@@ -1,0 +1,54 @@
+.perfil {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg,
+            #146152 0%,
+            #44803F 50%,
+            #B4CF66 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-perfil {
+    width: 450px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 50px;
+    box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.15);
+}
+
+.titulo-perfil {
+    font-size: 38px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info-perfil {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.info-perfil strong {
+    color: #44803F;
+}
+
+.botao-sair {
+    width: 100%;
+    padding: 18px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 12px;
+    background-color: #44803F;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-sair:hover {
+    transform: scale(1.02);
+}

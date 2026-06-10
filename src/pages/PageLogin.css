@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page-login {
+    width: 100%;
+    min-height: 100vh;
+
+    background: linear-gradient(135deg,
+            #146152 0%,
+            #44803F 50%,
+            #B4CF66 100%);
+}

@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.app {
+    width: 100%;
+    min-height: 900px;
+}
+
+.topo {
+    width: 100%;
+    min-height: 900px;
+
+    background: linear-gradient(135deg,
+            #146152 0%,
+            #44803F 50%,
+            #B4CF66 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px;
+}
+
+.conteudo-topo {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 60px;
+}
+
+.lado-esquerdo {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding-left: 60px;
+}
+
+.nome {
+    font-size: 90px;
+    font-weight: 800;
+
+    color: white;
+}
+
+.subtitulo-topo {
+    font-size: 32px;
+
+    color: white;
+
+    margin-top: 20px;
+}
+
+.lado-direito {
+    width: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-login {
+    width: 100%;
+
+    background-color: white;
+
+    border-radius: 25px;
+
+    padding: 50px;
+
+    box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.15);
+}
+
+.meio1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.conta {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.email {
+    margin-top: 15px;
+
+    font-size: 18px;
+
+    color: gray;
+
+    text-align: center;
+}
+
+.meio2 {
+    margin-top: 20px;
+}
+
+.caixa-texto {
+    width: 100%;
+
+    padding: 18px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ccc;
+
+    font-size: 18px;
+}
+
+.meio-botao {
+    margin-top: 25px;
+}
+
+.botao-verde {
+    width: 100%;
+
+    padding: 18px;
+
+    background-color: #44803F;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao-verde:hover {
+    transform: scale(1.02);
+}

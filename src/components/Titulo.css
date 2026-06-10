@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.topo {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 60px;
+}
+
+.conteudo-topo {
+  width: 100%;
+  max-width: 1600px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 80px;
+}
+
+.lado-esquerdo {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding-left: 60px;
+}
+
+.nome {
+  font-size: 90px;
+  font-weight: 800;
+
+  color: white;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.subtitulo-esquerda {
+  font-size: 32px;
+
+  color: white;
+
+  margin-top: 20px;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.lado-direito {
+  width: 500px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-login {
+  width: 100%;
+
+  background-color: white;
+
+  border-radius: 25px;
+
+  padding: 50px;
+
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.15);
+}
+
+.meio1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.conta {
+  font-size: 38px;
+  font-weight: bold;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.email {
+  margin-top: 15px;
+
+  font-size: 18px;
+
+  color: gray;
+
+  text-align: center;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.meio2 {
+  margin-top: 35px;
+}
+
+.caixa-texto {
+  width: 100%;
+
+  padding: 18px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ccc;
+
+  font-size: 18px;
+}
+
+.meio-botao {
+  margin-top: 25px;
+}
+
+.botao-verde {
+  width: 100%;
+
+  padding: 18px;
+
+  background-color: #44803F;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 12px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.botao-verde:hover {
+  transform: scale(1.02);
+}
+
+.outra-opcao {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 25px;
+
+  color: gray;
+
+  font-size: 18px;
+}
+
+.botao-google,
+.botao-apple {
+  margin-top: 20px;
+}
+
+.google,
+.apple {
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background-color: #eeeeee;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 12px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.google:hover,
+.apple:hover {
+  transform: scale(1.02);
+}
+
+.google-text,
+.apple-text {
+  font-size: 17px;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.google-icon,
+.apple-icon {
+  font-size: 24px;
+}
+
+.login-direto {
+  margin-top: 35px;
+
+  display: flex;
+  justify-content: center;
+
+  font-size: 16px;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
