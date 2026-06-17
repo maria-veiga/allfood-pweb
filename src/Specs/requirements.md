@@ -1,33 +1,94 @@
-## Requirements - AllFood
+# Requirements - AllFood
 
- Requisitos Funcionais
+## Requisitos Funcionais
 
-RF01 - O sistema deve permitir que o usuário acesse a tela inicial.
+### RF01 - Acessar a tela de login
 
-RF02 - O sistema deve permitir o cadastro de usuários.
+O sistema deve permitir que o usuário acesse a tela inicial pela rota `/`.
 
-RF03 - O sistema deve permitir o acesso à página de perfil.
+### RF02 - Cadastrar usuários
 
-RF04 - O sistema deve exibir produtos cadastrados.
+O sistema deve permitir o cadastro de novos usuários.
 
-RF05 - O sistema deve permitir a pesquisa de produtos pelo nome.
+### RF03 - Navegar entre páginas
 
-RF06 - O sistema deve permitir filtrar produtos por categoria.
+O sistema deve utilizar React Router DOM para navegação.
 
-RF07 - O sistema deve exibir uma barra de navegação com ícones de acesso rápido.
+### RF04 - Exibir produtos
 
-RF08 - O sistema deve permitir acessar a área de perfil pelo ícone correspondente.
+O sistema deve apresentar os produtos em formato de cards.
 
-RF09 - O sistema deve exibir informações do usuário na página de perfil.
+### RF05 - Pesquisar produtos
+
+O sistema deve permitir pesquisar produtos pelo nome.
+
+### RF06 - Filtrar produtos por categoria
+
+O sistema deve permitir filtrar produtos pela SideBar.
+
+Categorias disponíveis:
+
+* Frutas
+* Verduras
+* Temperos
+* Outros
+
+### RF07 - Controlar menu lateral
+
+O sistema deve permitir abrir e fechar a SideBar.
+
+### RF08 - Acessar perfil
+
+O sistema deve permitir acessar a página de perfil.
+
+### RF09 - Reinicializar filtros
+
+O sistema deve redefinir filtros ao clicar na logo.
+
+## Regras de Negócio
+
+### RN01
+
+A pesquisa deve ignorar letras maiúsculas e minúsculas.
+
+### RN02
+
+A categoria padrão deve ser "Todos".
+
+### RN03
+
+Pesquisa e filtros devem funcionar simultaneamente.
+
+### RN04
+
+O botão "Comprar" não deve finalizar compras enquanto não houver integração com API.
 
 ## Requisitos Não Funcionais
 
-RNF01 - O sistema deve possuir interface responsiva.
+### RNF01 - Responsividade
 
-RNF02 - O sistema deve apresentar tempo de resposta inferior a dois segundos.
+O sistema deve adaptar-se a diferentes tamanhos de tela.
 
-RNF03 - O sistema deve utilizar React como framework principal.
+### RNF02 - Desempenho
 
-RNF04 - O sistema deve possuir layout moderno e intuitivo.
+As páginas devem possuir tempo de resposta inferior a dois segundos.
 
-RNF05 - O sistema deve utilizar uma paleta de cores baseada em tons de verde.
+### RNF03 - Tecnologia
+
+O sistema deve utilizar React como framework principal.
+
+### RNF04 - Manutenibilidade
+
+O código deve ser organizado em componentes reutilizáveis.
+
+### RNF05 - Usabilidade
+
+A interface deve ser intuitiva e de fácil utilização.
+
+### RNF06 - Identidade Visual
+
+O sistema deve utilizar gradientes baseados nas cores:
+
+* `#146152`
+* `#44803F`
+* `#B4CF66`
