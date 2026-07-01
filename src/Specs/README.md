@@ -53,7 +53,7 @@ src/
 │   ├── Navbar/
 │   ├── ProductCard/
 │   ├── SideBar/
-│   └── Title/
+│   └── Titulo/
 ├── pages/
 │   ├── PageLogin/
 │   ├── Cadastro/
